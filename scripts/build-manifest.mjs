@@ -175,6 +175,19 @@ const components = [
     ],
   },
   {
+    title: "فيديوهات المهد (ريلز)",
+    icon: "sicon-image",
+    name: "cradle-reels",
+    props: { "min-height": "560px" },
+    fields: reelsFields({ kicker: ["من البيوت", "From real homes"], title: ["لحظات صغيرة بملابس مهد", "Little moments in Mahd"], text: ["", ""],
+      items: [
+        ["https://videos.pexels.com/video-files/6391711/6391711-sd_360_640_24fps.mp4", "https://images.pexels.com/videos/6391711/pexels-photo-6391711.jpeg?auto=compress&cs=tinysrgb&w=600", ["قيلولة الظهر", "Afternoon nap"], ["بطانية القطن العضوي", "Organic cotton blanket"], ["اطلب البطانية", "Order the blanket"], "#gift"],
+        ["https://videos.pexels.com/video-files/7267509/7267509-sd_360_640_24fps.mp4", "https://images.pexels.com/videos/7267509/pexels-photo-7267509.jpeg?auto=compress&cs=tinysrgb&w=600", ["أول ابتسامة", "First smile"], ["بودي بأزرار جانبية", "Side-snap bodysuit"], ["دليل المقاس", "Size guide"], "#size"],
+        ["https://videos.pexels.com/video-files/7267525/7267525-sd_360_640_24fps.mp4", "https://images.pexels.com/videos/7267525/pexels-photo-7267525.jpeg?auto=compress&cs=tinysrgb&w=600", ["وقت اللعب", "Playtime"], ["مقاس ٣–٦", "Size 3–6"], ["", ""], ""],
+        ["https://videos.pexels.com/video-files/6849054/6849054-sd_360_640_30fps.mp4", "https://images.pexels.com/videos/6849054/pexels-photo-6849054.jpeg?auto=compress&cs=tinysrgb&w=600", ["بعد الحمام", "After the bath"], ["منشفة بقبعة", "Hooded towel"], ["", ""], ""],
+      ] }),
+  },
+  {
     title: "أسئلة المهد",
     icon: "sicon-help",
     name: "baby-faq",
@@ -242,6 +255,13 @@ const components = [
     }),
   },
   {
+    title: "بطاقة هدية المهد (نافذة الخصم)",
+    icon: "sicon-star",
+    name: "cradle-offer",
+    props: { "min-height": "320px" },
+    fields: offerFields({ kicker: ["أهلاً بالصغير", "Welcome, little one"], title: ["خصم لأول طلب للمولود", "Off the first newborn order"], text: ["استخدمي الكود ونرسل معه هدية صغيرة للمولود.", "Use the code and we add a little newborn gift."], percent: ["١٥٪", "15%"], code: "MAHD15", note: ["لأول طلب فقط.", "First order only."], button: ["تسوّقي الآن", "Shop now"], image: IMG.feet }),
+  },
+  {
     title: "فوتر المهد",
     icon: "sicon-store",
     name: "cloud-footer",
@@ -258,26 +278,6 @@ const components = [
       waMessage: ["مرحباً، عندي سؤال عن طلبي", "Hello, I have a question about my order"],
       waBg: "#7cc5b8", waInk: "#1f3b36", topBg: "#f08a7e", topInk: "#ffffff",
     }),
-  },
-  {
-    title: "فيديوهات المهد (ريلز)",
-    icon: "sicon-image",
-    name: "cradle-reels",
-    props: { "min-height": "560px" },
-    fields: reelsFields({ kicker: ["من البيوت", "From real homes"], title: ["لحظات صغيرة بملابس مهد", "Little moments in Mahd"], text: ["", ""],
-      items: [
-        ["https://videos.pexels.com/video-files/6391711/6391711-sd_360_640_24fps.mp4", "https://images.pexels.com/videos/6391711/pexels-photo-6391711.jpeg?auto=compress&cs=tinysrgb&w=600", ["قيلولة الظهر", "Afternoon nap"], ["بطانية القطن العضوي", "Organic cotton blanket"], ["اطلب البطانية", "Order the blanket"], "#gift"],
-        ["https://videos.pexels.com/video-files/7267509/7267509-sd_360_640_24fps.mp4", "https://images.pexels.com/videos/7267509/pexels-photo-7267509.jpeg?auto=compress&cs=tinysrgb&w=600", ["أول ابتسامة", "First smile"], ["بودي بأزرار جانبية", "Side-snap bodysuit"], ["دليل المقاس", "Size guide"], "#size"],
-        ["https://videos.pexels.com/video-files/7267525/7267525-sd_360_640_24fps.mp4", "https://images.pexels.com/videos/7267525/pexels-photo-7267525.jpeg?auto=compress&cs=tinysrgb&w=600", ["وقت اللعب", "Playtime"], ["مقاس ٣–٦", "Size 3–6"], ["", ""], ""],
-        ["https://videos.pexels.com/video-files/6849054/6849054-sd_360_640_30fps.mp4", "https://images.pexels.com/videos/6849054/pexels-photo-6849054.jpeg?auto=compress&cs=tinysrgb&w=600", ["بعد الحمام", "After the bath"], ["منشفة بقبعة", "Hooded towel"], ["", ""], ""],
-      ] }),
-  },
-  {
-    title: "بطاقة هدية المهد (نافذة الخصم)",
-    icon: "sicon-star",
-    name: "cradle-offer",
-    props: { "min-height": "320px" },
-    fields: offerFields({ kicker: ["أهلاً بالصغير", "Welcome, little one"], title: ["خصم لأول طلب للمولود", "Off the first newborn order"], text: ["استخدمي الكود ونرسل معه هدية صغيرة للمولود.", "Use the code and we add a little newborn gift."], percent: ["١٥٪", "15%"], code: "MAHD15", note: ["لأول طلب فقط.", "First order only."], button: ["تسوّقي الآن", "Shop now"], image: IMG.feet }),
   },
 ];
 
