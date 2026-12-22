@@ -1,4 +1,4 @@
-import { L, px, text, area, plain, color, image, url, collection, buyHint, headerFields, footerFields, statsFields, brandsFields, partnersFields, contactFields, reelsFields, offerFields, writeBundle } from "./kit.mjs";
+import { L, px, text, area, plain, color, image, url, collection, buyHint, statsFields, brandsFields, partnersFields, contactFields, reelsFields, offerFields, writeBundle } from "./kit.mjs";
 
 const IMG = {
   hero: px(20311399, 1400),
@@ -18,23 +18,6 @@ const IMG = {
 };
 
 const components = [
-  {
-    title: "رأس المهد",
-    icon: "sicon-store",
-    name: "cloud-bar",
-    props: { "min-height": "96px" },
-    fields: headerFields({
-      thumbDesc: "المقاس المقترح 152×104 بكسل. تُقص على شكل غيمة. تظهر بحجم ٣٨×٢٦ بكسل.",
-      bars: [
-        ["هدية للمولود مع أول طلب", "A newborn gift with your first order", "image", "", IMG.thumb, "right"],
-        ["قطن عضوي ١٠٠٪ في كل الملابس", "100% organic cotton in every outfit", "icon", "sicon-star", "", "still"],
-        ["استبدال المقاس مجاناً خلال ٣٠ يوماً", "Free size exchange within 30 days", "icon", "sicon-refresh", "", "right"],
-      ],
-      brand: ["مهد", "Mahd"], mark: ["لأول أيامه وأجمل لياليك", "for his first days and your best nights"],
-      links: [[["المقاس", "Size"], "#size"], [["المراحل", "Stages"], "#milestones"], [["القماش", "Fabric"], "#fabric"], [["الهدية", "Gift"], "#gift"]],
-      fontDesc: "الافتراضي خط المتجر من سلة. فعّله فقط إذا أردت خط بلاي بن العربي للعناوين والنص.",
-    }),
-  },
   {
     title: "واجهة المهد",
     icon: "sicon-image",
@@ -184,7 +167,7 @@ const components = [
         ["https://videos.pexels.com/video-files/6391711/6391711-sd_360_640_24fps.mp4", "https://images.pexels.com/videos/6391711/pexels-photo-6391711.jpeg?auto=compress&cs=tinysrgb&w=600", ["قيلولة الظهر", "Afternoon nap"], ["بطانية القطن العضوي", "Organic cotton blanket"], ["اطلب البطانية", "Order the blanket"], "#gift"],
         ["https://videos.pexels.com/video-files/7267509/7267509-sd_360_640_24fps.mp4", "https://images.pexels.com/videos/7267509/pexels-photo-7267509.jpeg?auto=compress&cs=tinysrgb&w=600", ["أول ابتسامة", "First smile"], ["بودي بأزرار جانبية", "Side-snap bodysuit"], ["دليل المقاس", "Size guide"], "#size"],
         ["https://videos.pexels.com/video-files/7267525/7267525-sd_360_640_24fps.mp4", "https://images.pexels.com/videos/7267525/pexels-photo-7267525.jpeg?auto=compress&cs=tinysrgb&w=600", ["وقت اللعب", "Playtime"], ["مقاس ٣–٦", "Size 3–6"], ["", ""], ""],
-        ["https://videos.pexels.com/video-files/6849054/6849054-sd_360_640_30fps.mp4", "https://images.pexels.com/videos/6849054/pexels-photo-6849054.jpeg?auto=compress&cs=tinysrgb&w=600", ["بعد الحمام", "After the bath"], ["منشفة بقبعة", "Hooded towel"], ["", ""], ""],
+        ["https://videos.pexels.com/video-files/6849054/6849054-sd_360_640_30fps.mp4", "https://images.pexels.com/photos/20311399/pexels-photo-20311399.jpeg?auto=compress&cs=tinysrgb&w=1400", ["بعد الحمام", "After the bath"], ["منشفة بقبعة", "Hooded towel"], ["", ""], ""],
       ] }),
   },
   {
@@ -261,30 +244,12 @@ const components = [
     props: { "min-height": "320px" },
     fields: offerFields({ kicker: ["أهلاً بالصغير", "Welcome, little one"], title: ["خصم لأول طلب للمولود", "Off the first newborn order"], text: ["استخدمي الكود ونرسل معه هدية صغيرة للمولود.", "Use the code and we add a little newborn gift."], percent: ["١٥٪", "15%"], code: "MAHD15", note: ["لأول طلب فقط.", "First order only."], button: ["تسوّقي الآن", "Shop now"], image: IMG.feet }),
   },
-  {
-    title: "فوتر المهد",
-    icon: "sicon-store",
-    name: "cloud-footer",
-    props: { "min-height": "300px" },
-    fields: footerFields({
-      announce: ["هدية للمولود مع أول طلب — استبدال المقاس مجاناً", "A newborn gift with your first order — free size exchange"],
-      brand: ["مهد", "Mahd"], mark: ["لأول أيامه وأجمل لياليك", "for his first days and your best nights"],
-      about: ["متجر سعودي لملابس ومستلزمات الأطفال من القطن العضوي، من الولادة حتى سنتين.", "A Saudi store for organic cotton baby clothes and essentials, from birth to two years."],
-      payBg: "#ffffff", payInk: "#2e3550", payAccent: "#f08a7e",
-      col1Title: ["المتجر", "Shop"],
-      col1: [[["دليل المقاس", "Size guide"], "#size"], [["صندوق الهدية", "Gift box"], "#gift"], [["المراحل", "Stages"], "#milestones"]],
-      col2: [[["الأسئلة", "Questions"], "#faq"], [["القماش", "Fabric"], "#fabric"], [["تواصل معنا", "Contact"], "#contact"]],
-      copyright: ["© ٢٠٢٦ مهد. جميع الحقوق محفوظة.", "© 2026 Mahd. All rights reserved."],
-      waMessage: ["مرحباً، عندي سؤال عن طلبي", "Hello, I have a question about my order"],
-      waBg: "#7cc5b8", waInk: "#1f3b36", topBg: "#f08a7e", topInk: "#ffffff",
-    }),
-  },
 ];
 
-const tail = ["baby-stats", "baby-brands", "baby-partners", "baby-help", "cradle-offer", "cloud-footer"];
+const tail = ["baby-stats", "baby-brands", "baby-partners", "baby-help", "cradle-offer"];
 const templates = [
-  { name: "mahd", is_default: true, primary_color: "#f08a7e", order: ["cloud-bar", "cradle-hero", "size-guide", "milestone-track", "fabric-promise", "gift-set", "sleep-chart", "mom-chat", "cradle-reels", "baby-faq", ...tail] },
-  { name: "hanan", is_default: false, primary_color: "#5fae9f", order: ["cloud-bar", "cradle-hero", "gift-set", "size-guide", "mom-chat", "cradle-reels", "baby-faq", ...tail] },
+  { name: "mahd", is_default: true, primary_color: "#f08a7e", order: ["cradle-hero", "size-guide", "milestone-track", "fabric-promise", "gift-set", "sleep-chart", "mom-chat", "cradle-reels", "baby-faq", ...tail] },
+  { name: "hanan", is_default: false, primary_color: "#5fae9f", order: ["cradle-hero", "gift-set", "size-guide", "mom-chat", "cradle-reels", "baby-faq", ...tail] },
 ];
 
 writeBundle({
