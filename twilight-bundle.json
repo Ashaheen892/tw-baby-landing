@@ -3540,20 +3540,20 @@
         {
             "id": "c79c047e-285f-4890-b8f2-73b4c8cd197b",
             "path": "templates.mahd",
-            "category_id": "",
+            "category_id": 915304371,
             "primary_color": "#f08a7e",
-            "thumbnail": "",
-            "is_default": true,
-            "public_preview_url": "https://salla.design/preview/s/6uluvkl2owdi/mahd"
+            "thumbnail": null,
+            "public_preview_url": "https://salla.design/preview/s/6uluvkl2owdi/mahd",
+            "is_default": true
         },
         {
             "id": "73387cbc-eaee-4fa1-bafe-964056d44729",
             "path": "templates.hanan",
-            "category_id": "",
+            "category_id": null,
             "primary_color": "#5fae9f",
-            "thumbnail": "",
-            "is_default": false,
-            "public_preview_url": "https://salla.design/preview/s/6uluvkl2owdi/hanan"
+            "thumbnail": null,
+            "public_preview_url": "https://salla.design/preview/s/6uluvkl2owdi/hanan",
+            "is_default": false
         }
     ]
 }
